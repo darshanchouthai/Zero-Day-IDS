@@ -1,0 +1,4 @@
+venv
+# Ignore generated training data
+/training_results/data/processed/
+/training_results/data/raw/
